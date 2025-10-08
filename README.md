@@ -1,0 +1,2 @@
+# NEWS4H_2023_FPS02
+New S4H2023 system with FPS02: ip 172.24.138.236
